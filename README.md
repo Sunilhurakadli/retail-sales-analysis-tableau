@@ -11,6 +11,9 @@ performance and geographical sales distribution.
 - Tableau
 - GitHub
 
+## Dataset
+[Download Online Retail Dataset](https://archive.ics.uci.edu/dataset/352/online+retail)
+
 ## Project Objectives
 - Investigate data quality and prepare data for analysis.
 - Analyze sales and revenue trends.
