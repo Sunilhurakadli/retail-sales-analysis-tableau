@@ -11,6 +11,15 @@ performance and geographical sales distribution.
 - Tableau
 - GitHub
 
+## SQL Analysis
+- Data quality checks
+- KPI calculations
+- Monthly revenue analysis
+- Top-performing products
+- Top-performing customers
+- Country-wise revenue analysis
+
+[View SQL Queries](SQL/retail_sales_analysis.sql)
 ## Dataset
 [Download Online Retail Dataset](https://archive.ics.uci.edu/dataset/352/online+retail)
 
