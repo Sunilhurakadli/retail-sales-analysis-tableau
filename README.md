@@ -8,6 +8,7 @@ performance and geographical sales distribution.
 ## Tools & Technologies
 - Python
 - Jupyter Notebook
+- MySQL
 - Tableau
 - GitHub
 
