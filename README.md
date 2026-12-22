@@ -19,7 +19,7 @@ performance and geographical sales distribution.
 - Top-performing customers
 - Country-wise revenue analysis
 
-[View SQL Queries](SQL/retail_sales_analysis.sql)
+[View SQL Queries](SQL/Retail_Sales_Analysis.sql)
 ## Dataset
 [Download Online Retail Dataset](https://archive.ics.uci.edu/dataset/352/online+retail)
 
